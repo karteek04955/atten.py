@@ -1,0 +1,19 @@
+{
+  "apps_script_url": "https://script.google.com/macros/s/AKfycbyVfjh6N7MtCJF79AzQRX6MIhZxj2c1r3uwvl6yeWGO0Ktuo_oqqADDJXdAdHJY8ZFD/exec",
+  "face_match_thresh": 0.52,
+  "frame_skip": 3,
+  "detect_scale": 0.5,
+  "qr_scale": 0.75,
+  "camera_width": 640,
+  "camera_height": 480,
+  "face_model": "hog",
+  "qr_timeout_sec": 45,
+  "face_timeout_sec": 25,
+  "auto_redirect_sec": 2,
+  "max_login_attempts": 5,
+  "session_lock_min": 15,
+  "org_name": "AttendX Pro",
+  "org_subtitle": "Identity & Attendance Management",
+  "allow_duplicate_login": false,
+  "require_face_for_logout": true
+}
